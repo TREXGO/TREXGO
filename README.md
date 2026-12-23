@@ -29,8 +29,8 @@ open-source projects that make a positive impact.
 - 🎬 **AI short-video engines** — code-rendered Blender/Python
   pipelines for Roblox-style story Shorts: script → staging →
   voice → captions → render, no AI-video credits.
-  - 🏙️ **[Town Story Engine (fork)](https://github.com/TREXGO/town-story-engine)**
-    — my upgraded fork of the MIT-licensed town-story-engine: trendy
+  - 🏙️ **[Story Shorts Engine](https://github.com/TREXGO/story-shorts-engine)**
+    — my heavily upgraded story engine: trendy
     cast, emotion faces, power VFX (aura, fireball, heal, shockwave,
     speed lines, glow eyes), system UI popups, fast camera cuts and a
     phonk audio bed.
@@ -55,7 +55,7 @@ Python · Blender · FFmpeg · JavaScript/Three.js · AI coding agents
 | Project | What it is | Status |
 |---|---|---|
 | *(next)* | Defensive cyber tools (own-network Wi-Fi safety, old-device hardening) | Planned — main direction |
-| [Town Story Engine (fork)](https://github.com/TREXGO/town-story-engine) | Roblox story video engine, upgraded with trendy cast/VFX | Active |
+| [Story Shorts Engine](https://github.com/TREXGO/story-shorts-engine) | Roblox-style story video engine with trendy cast/VFX | Active |
 | [Facts Shorts Engine](https://github.com/TREXGO/facts-shorts-engine) | Code-rendered "Why…?" facts videos | Active |
 | *(next)* | AI automation helpers (caption timing, loudness, render pipeline) | Coming soon |
 | *(next)* | Student-helping projects (attendance, offers tracker, study tools) | Coming soon |

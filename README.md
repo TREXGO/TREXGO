@@ -19,9 +19,12 @@ open-source projects that make a positive impact.
   phones/laptops, spotting phishing links, and understanding
   security basics in plain language. No offensive tools — the goal
   is helping people defend themselves.
-- 🤖 **AI automation helpers** *(in progress / coming soon)* —
-  small tools that automate repetitive creator and developer work:
-  caption timing, loudness checking, and render-pipeline helpers.
+- 🤖 **AI automation helpers** — small tools that automate repetitive
+  creator and developer work.
+  - 🪙 **[Token Saver](https://github.com/TREXGO/token-saver)** —
+    restructures messy, vague prompts into precise requests and trims
+    pasted context, so AI coding assistants waste fewer tokens and
+    credits. Pure Python, works offline, no API keys.
 - 🎓 **Student-helping projects** *(in progress / coming soon)* —
   practical tools for students: attendance tracking help, a
   verified tracker of free student AI/dev offers, and study/notes
@@ -57,7 +60,7 @@ Python · Blender · FFmpeg · JavaScript/Three.js · AI coding agents
 | *(next)* | Defensive cyber tools (own-network Wi-Fi safety, old-device hardening) | Planned — main direction |
 | [Story Shorts Engine](https://github.com/TREXGO/story-shorts-engine) | Roblox-style story video engine with trendy cast/VFX | Active |
 | [Facts Shorts Engine](https://github.com/TREXGO/facts-shorts-engine) | Code-rendered "Why…?" facts videos | Active |
-| *(next)* | AI automation helpers (caption timing, loudness, render pipeline) | Coming soon |
+| [Token Saver](https://github.com/TREXGO/token-saver) | Prompt structuring + token budgeting for AI coding assistants | Active |
 | *(next)* | Student-helping projects (attendance, offers tracker, study tools) | Coming soon |
 
 - 😄 Pronouns: He/Him

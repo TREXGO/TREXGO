@@ -19,6 +19,12 @@ open-source projects that make a positive impact.
   phones/laptops, spotting phishing links, and understanding
   security basics in plain language. No offensive tools — the goal
   is helping people defend themselves.
+  - 🧪 **[Cyber Defense Lab](https://github.com/TREXGO/cyber-defense-lab)**
+    — source-linked 2026 cyber-incident dataset, daily-synced CISA
+    Known Exploited Vulnerabilities catalog, an AI teacher with a
+    step-by-step defensive curriculum and playbooks, and a
+    permission-gated scanner for outdated libraries and missing
+    security headers on your own sites.
 - 🤖 **AI automation helpers** — small tools that automate repetitive
   creator and developer work.
   - 🪙 **[Token Saver](https://github.com/TREXGO/token-saver)** —
@@ -48,8 +54,8 @@ Python · Blender · FFmpeg · JavaScript/Three.js · AI coding agents
 
 ## Currently
 
-- Learning defensive security and planning my first cyber tools
-  for home users on older hardware
+- Learning defensive security and growing Cyber Defense Lab for
+  students and home users on older hardware
 - Looking for open-source projects where a CSE student can genuinely
   help — documentation, small tools, security awareness
 
@@ -57,7 +63,7 @@ Python · Blender · FFmpeg · JavaScript/Three.js · AI coding agents
 
 | Project | What it is | Status |
 |---|---|---|
-| *(next)* | Defensive cyber tools (own-network Wi-Fi safety, old-device hardening) | Planned — main direction |
+| [Cyber Defense Lab](https://github.com/TREXGO/cyber-defense-lab) | Incident dataset + KEV sync + AI teacher + defensive curriculum + own-site scanner | Active — main direction |
 | [Story Shorts Engine](https://github.com/TREXGO/story-shorts-engine) | Roblox-style story video engine with trendy cast/VFX | Active |
 | [Facts Shorts Engine](https://github.com/TREXGO/facts-shorts-engine) | Code-rendered "Why…?" facts videos | Active |
 | [Token Saver](https://github.com/TREXGO/token-saver) | Prompt structuring + token budgeting for AI coding assistants | Active |
